@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.5.1",
+      "date": "2026-11-28T22:59:07+01:00",
+      "title": "Mett-Client v0.5.1: Stabilere FPS",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Weniger Ruckler: HUD aus dem Zwischenspeicher, weniger Suchen im Hintergrund.",
+      "body": "- Stabilere FPS: Das HUD wird nur noch neu gezeichnet, wenn sich etwas ändert (etwa halb so viel Zeit je Bild)\n- Weniger Last im Hintergrund: Speichersuchen laufen einzeln, mit Pausen und nur noch bei Bedarf\n- Mett-Client beendet sich sofort statt nach bis zu einer Minute\n- Die Diagnose zeigt, welche Suchen wie lange gelaufen sind\n- Bekannt: Zoom, Fullbright und Java-Aussehen brauchen nach dem Start etwas länger, bis sie bereit sind",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.5.1"
+    },
+    {
       "id": "mettclient-v0.5.0",
       "date": "2026-11-25T20:42:04+01:00",
       "title": "Mett-Client v0.5.0: Direction HUD",
