@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.5.2",
+      "date": "2026-12-08T19:03:24+01:00",
+      "title": "Mett-Client v0.5.2: Volle FPS mit Chat",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Das Chat-Plugin bremst das Spiel nicht mehr aus.",
+      "body": "- Deutlich höhere FPS mit Chat-Anzeige und Java-Aussehen: Das Chat-Plugin weckt das Spiel nicht mehr 100-mal pro Sekunde (auf Lifeboat gemessen: 109 → 171 FPS, ohne Mett 178)\n- Das HUD zeichnet bei Änderungen nur noch den betroffenen Bereich neu\n- Rüstung und Effekte suchen seltener im Hintergrund; Effekte direkt nach einem getrunkenen Trank",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.5.2"
+    },
+    {
       "id": "mettclient-v0.5.1",
       "date": "2026-11-28T22:59:07+01:00",
       "title": "Mett-Client v0.5.1: Stabilere FPS",
