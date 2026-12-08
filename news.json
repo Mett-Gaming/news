@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.5.3",
+      "date": "2026-12-08T19:51:21+01:00",
+      "title": "Mett-Client v0.5.3: Fit für Minecraft 1.26.70",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Armor HUD wieder da, kein Absturz mehr mit OBS.",
+      "body": "- Angepasst an Minecraft 1.26.70: Armor HUD und Gegenstandszähler funktionieren wieder\n- Behoben: Absturz von Minecraft beim Beenden von Mett, wenn gleichzeitig die Spielaufnahme von OBS (oder ein anderes Overlay) lief\n- AppleSkin sucht nicht mehr endlos, wenn es zur Spielversion nicht passt, und meldet das im Menü\n- Bekannt mit Minecraft 1.26.70: Die eigene Chat-Eingabe und AppleSkin sind ausgefallen, T öffnet den normalen Chat. Wird untersucht",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.5.3"
+    },
+    {
       "id": "mettclient-v0.5.2",
       "date": "2026-12-08T19:03:24+01:00",
       "title": "Mett-Client v0.5.2: Volle FPS mit Chat",
