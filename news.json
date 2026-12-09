@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.6.1",
+      "date": "2026-12-10T00:40:00+01:00",
+      "title": "Mett-Client v0.6.1: AppleSkin, Chat-Verlauf und Server-Symbole wieder da",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "AppleSkin, Chat-Verlauf und Server-Symbole funktionieren wieder mit Minecraft 1.26.70, und der Mett-Chat sieht aus wie Minecrafts eigener.",
+      "body": "- 🍎 AppleSkin funktioniert wieder mit Minecraft 1.26.70, auch bei vollem Hunger\n- 💬 Chat-Verlauf wieder da: Mett schreibt mit, was der Chat zeigt, nur solange das Spiel läuft, nichts wird gespeichert\n- 🚢 Server-Symbole (z. B. auf Lifeboat) erscheinen wieder im Mett-Chat, in derselben Größe wie im Spiel\n- 🔤 Der Mett-Chat sieht aus wie Minecrafts eigener: gleiche Zeichenbreiten, Fettdruck wird angezeigt\n- ⚡ Der Chat rückt nach dem Betreten einer Welt viel schneller an die Java-Position",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.6.1"
+    },
+    {
       "id": "mettclient-v0.6.0",
       "date": "2026-12-09T19:36:28+01:00",
       "title": "Mett-Client v0.6.0: Viel schneller, angepinnte Server, F3 und Wegpunkte",
