@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.6.0",
+      "date": "2026-12-09T19:36:28+01:00",
+      "title": "Mett-Client v0.6.0: Viel schneller, angepinnte Server, F3 und Wegpunkte",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Mett lädt nach dem Betreten einer Welt viel schneller und bringt angepinnte Server, F3-Menü, Wegpunkte und Chunk-Grenzen.",
+      "body": "- ⚡ Viel schneller nach dem Betreten einer Welt: Mett durchsucht nicht mehr den ganzen Spielspeicher, sondern liest gezielt von wenigen Stellen aus. Weniger Ruckler, weniger Last\n- 📌 Angepinnte Server: bis zu zwei Lieblingsserver stehen im Hauptmenü direkt über „Spielen“ und verbinden mit einem Klick\n- 🧭 F3-Menü mit Position, Richtung, Chunk und Dimension\n- 📍 Wegpunkte, auch automatisch am Todesort, je Welt und Server\n- 🟨 Chunk-Grenzen zum Einblenden\n- ⚠️ Warnung bei fast kaputter Ausrüstung und ohne Totem in der Hand\n- 🖼️ Screenshot-Galerie im Menü\n- Bekannt mit Minecraft 1.26.70: AppleSkin und der Chat-Verlauf sind weiterhin ausgefallen und melden das im Menü",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.6.0"
+    },
+    {
       "id": "mettclient-v0.5.4",
       "date": "2026-12-08T22:52:23+01:00",
       "title": "Mett-Client v0.5.4: Chat-Eingabe wieder da",
