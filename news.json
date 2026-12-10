@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.7.0",
+      "date": "2026-12-10T23:30:00+01:00",
+      "title": "Mett-Client v0.7.0: Hitboxen und Chunk-Grenzen wie in Java",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Chunk-Grenzen und Hitboxen zeichnet Mett jetzt mit Minecrafts eigenem Renderer: hinter Blöcken verdeckt und ohne Zittern.",
+      "body": "- 📦 Neues Modul Hitboxen: die echten Kästen der Wesen wie in Java, mit Augenhöhe und Blickrichtung bei Spielern; F3 + B schaltet um\n- 🧱 Chunk-Grenzen hören wie in Java am Boden auf, nur die blauen Ecken des eigenen Chunks gehen durch\n- 🎯 Linien in der Welt zittern nicht mehr beim Laufen\n- ⌨️ F3 + Q zeigt die Tastenkürzel im Chat; mit gehaltenem F3 öffnen B und Q kein Emote-Rad und werfen nichts weg\n- 🔌 Angepinnte Server verbinden wieder\n- 🔧 Zoom, Fullbright und Java-Aussehen finden ihre Einstellungen bei jedem Spielstart",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.7.0"
+    },
+    {
       "id": "mettclient-v0.6.1",
       "date": "2026-12-10T00:40:00+01:00",
       "title": "Mett-Client v0.6.1: AppleSkin, Chat-Verlauf und Server-Symbole wieder da",
