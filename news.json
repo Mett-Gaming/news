@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.7.2",
+      "date": "2026-12-11T21:30:00+01:00",
+      "title": "Mett-Client v0.7.2: Ladebalken auf der XP-Leiste, Kamera bleibt im Menü stehen",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Beim Betreten einer Welt zeigt die XP-Leiste, wie weit Mett geladen hat, und die Kamera dreht sich im Mett-Menü nicht mehr mit.",
+      "body": "- ⏳ Die XP-Leiste wird beim Betreten einer Welt zum Ladebalken, darüber steht, woran Mett gerade ist, Fehler in Rot\n- 🖱️ Die Kamera bleibt wieder stehen, solange das Mett-Menü offen ist\n- ⚡ Armor HUD und Gegenstände sind schneller da, Plugins werden nicht mehr doppelt geladen\n- 📋 „Diagnose kopieren“ enthält jetzt einen Verlauf mit Uhrzeit, auch wenn du eine Welt verlässt oder gekickt wirst\n- 🧹 Aufgeräumt unter der Haube",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.7.2"
+    },
+    {
       "id": "mettclient-v0.7.0",
       "date": "2026-12-10T23:30:00+01:00",
       "title": "Mett-Client v0.7.0: Hitboxen und Chunk-Grenzen wie in Java",
