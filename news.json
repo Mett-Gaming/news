@@ -2,6 +2,17 @@
   "schema": 1,
   "items": [
     {
+      "id": "mettclient-v0.7.3",
+      "date": "2026-12-12T12:00:00+01:00",
+      "title": "Mett-Client v0.7.3: Chat-Anzeige und Crosshair auf mehr PCs",
+      "game": "mettclient",
+      "kind": "patchnotes",
+      "excerpt": "Chat-Anzeige und eigenes Crosshair finden Minecrafts Oberfläche jetzt auch auf PCs, auf denen sie bisher nicht erkannt wurde.",
+      "body": "- 🩹 Chat-Anzeige und Crosshair erkennen Minecrafts Oberfläche jetzt auch dort, wo bisher „Aufbau der Oberfläche nicht eindeutig erkannt“ stand\n- ⏳ Dadurch endet auch die Ladeanzeige beim Betreten einer Welt wieder schnell",
+      "image": "https://raw.githubusercontent.com/Mett-Gaming/launcher-catalog/main/covers/mettclient-hero.png",
+      "url": "https://github.com/Mett-Gaming/mett-client/releases/tag/v0.7.3"
+    },
+    {
       "id": "mettclient-v0.7.2",
       "date": "2026-12-11T21:30:00+01:00",
       "title": "Mett-Client v0.7.2: Ladebalken auf der XP-Leiste, Kamera bleibt im Menü stehen",
